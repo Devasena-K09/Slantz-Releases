@@ -2,11 +2,11 @@
 
 **Chat. Play. Dominate.**
 
-TitanChatX is an Android messenger with built-in games: Titan AI, end-to-end encrypted secret chats, Recall for deleted messages, friend duels, and a Titan Coins shop.
+Slantz is an Android messenger with built-in games: Titan AI, end-to-end encrypted secret chats, Recall for deleted messages, friend duels, and a Titan Coins shop.
 
 ## Download
 
-[**Download the latest APK**](https://github.com/Devasena-K09/TitanChatX-Releases/releases/latest/download/TitanChatX.apk)
+[**Download the latest APK**](https://github.com/Devasena-K09/Slantz-Releases/releases/latest/download/Slantz.apk)
 
 Current version: **v3.23.0**. Android only.
 
@@ -16,10 +16,10 @@ Current version: **v3.23.0**. Android only.
 3. Tap Install. If Play Protect shows a warning, choose "Install anyway" only if you got this link from us.
 
 ## Links
-- Website: https:titanchatx.questtitan.in
-- Privacy Policy: https://titanchatx.questtitan.in/privacy.html
-- Delete your account: https://titanchatx.questtitan.in/delete-account.html
+- Website: https:slantz.questtitan.in
+- Privacy Policy: https://slantz.questtitan.in/privacy.html
+- Delete your account: https://slantz.questtitan.in/delete-account.html
 - Contact: teamnirux@gmail.com
 
 ## Release notes
-See the [Releases](https://github.com/Devasena-K09/TitanChatX-Releases/releases) page for each version.
+See the [Releases](https://github.com/Devasena-K09/Slantz-Releases/releases) page for each version.
